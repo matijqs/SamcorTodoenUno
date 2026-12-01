@@ -4,35 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cotizador de Neumáticos</title>
-    <!-- Incluir el CSS de Bootstrap -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
     <link href="styles.css?v=stock1" rel="stylesheet">
-    
+
+    <!-- SheetJS -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.0/xlsx.full.min.js"></script>
 </head>
+
 <body>
-    
-    <button id="scrollButton">Ir al final</button>
-    
+    <button id="scrollButton" type="button">Ir al final</button>
+
     <div class="logo-container">
-        <!-- Ruta de la imagen corregida para GitHub -->
-        <img src="files/SAMCORLOGO-COLOR.png" alt="Logo de la Empresa" class="logo">
+        <img
+            src="files/SAMCORLOGO-COLOR.png"
+            alt="Logo de Samcor"
+            class="logo"
+        >
     </div>
 
     <div class="container mt-5">
         <div class="text-center">
-            <!-- Textos ajustados para el nuevo formato del cotizador -->
             <h1>Cotizador de Neumáticos</h1>
-            <p class="lead">Selecciona la cantidad y forma de pago, luego ingresa la medida.</p>
+            <p class="lead">
+                Selecciona la cantidad y forma de pago, luego ingresa la medida.
+            </p>
         </div>
 
         <div class="row justify-content-center">
             <div class="col-md-8">
-                
-                <!-- NUEVO: Selector de tipo de cotización -->
                 <div class="form-group">
-                    <label for="tipoPrecio" style="color: #fff; font-weight: bold;">Selecciona qué vas a cotizar:</label>
-                    <select id="tipoPrecio" class="form-control mb-3" style="background-color: #333; color: #fff; border: 1px solid #ff0000;">
+                    <label for="tipoPrecio" style="color: #fff; font-weight: bold;">
+                        Selecciona qué vas a cotizar:
+                    </label>
+
+                    <select
+                        id="tipoPrecio"
+                        class="form-control mb-3"
+                        style="background-color: #333; color: #fff; border: 1px solid #ff0000;"
+                    >
                         <option value="X 4 EFEC">4 Neumáticos (Efectivo/Transferencia)</option>
                         <option value="X 4 TC">4 Neumáticos (Tarjeta de Crédito)</option>
                         <option value="X 2 EFEC">2 Neumáticos (Efectivo/Transferencia)</option>
@@ -40,37 +55,113 @@
                     </select>
                 </div>
 
-                <!-- Formulario para ingresar la medida -->
                 <div class="form-group">
-                    <label for="medidaInput">Introduce la medida del neumático buscado y presiona Enter:</label>
-                    <input type="text" id="medidaInput" class="form-control" placeholder="Ejemplo: 2055516">
+                    <label for="medidaInput">
+                        Introduce la medida del neumático buscado y presiona Enter:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="medidaInput"
+                        class="form-control"
+                        placeholder="Ejemplo: 2055516"
+                    >
                 </div>
-                <button style="background-color: red;" id="searchButton" class="btn btn-primary btn-block">Buscar</button>
-                <button style="background-color: red;" id="cleanButton" class="btn btn-primary btn-block">Borrar</button>
+
+                <button
+                    type="button"
+                    style="background-color: red;"
+                    id="searchButton"
+                    class="btn btn-primary btn-block"
+                >
+                    Buscar
+                </button>
+
+                <button
+                    type="button"
+                    style="background-color: red;"
+                    id="cleanButton"
+                    class="btn btn-primary btn-block"
+                >
+                    Borrar
+                </button>
             </div>
         </div>
 
-        <p id="stockEstado" class="stock-estado" role="status" aria-live="polite">Stock total de todas las bodegas · Actualización diaria. Se carga al buscar.</p>
+        <p
+            id="stockEstado"
+            class="stock-estado"
+            role="status"
+            aria-live="polite"
+        >
+            Stock total de todas las bodegas · Actualización diaria. Se carga al buscar.
+        </p>
 
-        <!-- Contenedor de resultados -->
         <div id="resultados" class="mt-4"></div>
 
-        <!-- Botones de copiado -->
-        <button id="copySelectedButton" class="btn btn-success btn-block mt-4" style="display: none;">Copiar Seleccionados</button>
-        <button id="copyButton" class="btn btn-success btn-block mt-4" style="display:none;">Copiar Todo</button>
+        <button
+            type="button"
+            id="copySelectedButton"
+            class="btn btn-success btn-block mt-4"
+            style="display: none;"
+        >
+            Copiar Seleccionados
+        </button>
+
+        <button
+            type="button"
+            id="copyButton"
+            class="btn btn-success btn-block mt-4"
+            style="display: none;"
+        >
+            Copiar Todo
+        </button>
+
+        <div class="row justify-content-center mt-5">
+            <div class="col-md-8">
+                <section aria-labelledby="buscadorAutoTitulo">
+                    <h2 id="buscadorAutoTitulo" class="text-center">
+                        Busca por auto
+                    </h2>
+
+                    <p class="text-center">
+                        Elige la marca, el modelo y el año para consultar sus medidas.
+                    </p>
+
+                    <div id="ws-widget-493fec"></div>
+
+                    <p class="text-center mt-3">
+                        Datos de compatibilidad de
+                        <a
+                            title="Guía de medidas de ruedas y neumáticos"
+                            href="https://www.wheel-size.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >Wheel-Size.com</a>
+                    </p>
+                </section>
+            </div>
+        </div>
     </div>
 
-    <!-- Incluir el JS de Bootstrap -->
+    <!-- Librerías de la tienda -->
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 
-    <!-- Enlace al archivo JS -->
+    <!-- PapaParse y scripts del cotizador -->
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
     <script src="stock-facto.js?v=1"></script>
     <script src="script.js?v=stock1"></script>
-    
-    <!-- PapaParse para procesar CSV -->
-    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+    <!-- Buscador por auto de Wheel-Size -->
+    <script src="https://services.wheel-size.com/code/ws-widget.js"></script>
+    <script>
+        var samcorVehicleFinder = WheelSizeWidgets.create('#ws-widget-493fec', {
+            uuid: '493fecfcdfbb44219b167f4e670fe683',
+            type: 'finder-v2',
+            width: '100%'
+        });
+    </script>
 </body>
 </html>
-
