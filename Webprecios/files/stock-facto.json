@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:32:10.001Z",
+  "generatedAt": "2026-12-06T12:32:43.706Z",
   "status": "partial",
   "total": 582,
   "verified": 539,
@@ -9,43 +9,43 @@
       "sku": "14513NEX321",
       "status": "ok",
       "available": 17,
-      "checkedAt": "2026-12-05T12:05:53.588Z"
+      "checkedAt": "2026-12-06T12:02:52.716Z"
     },
     {
       "sku": "14513GRELP28",
       "status": "ok",
       "available": 9,
-      "checkedAt": "2026-12-05T12:05:56.275Z"
+      "checkedAt": "2026-12-06T12:02:55.871Z"
     },
     {
       "sku": "14513WESTCR868",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:05:58.968Z"
+      "checkedAt": "2026-12-06T12:02:59.058Z"
     },
     {
       "sku": "1457012WANSP203A",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:01.651Z"
+      "checkedAt": "2026-12-06T12:03:02.362Z"
     },
     {
       "sku": "1457013TX5",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:06:04.364Z"
+      "checkedAt": "2026-12-06T12:03:05.644Z"
     },
     {
       "sku": "15512SNSPS1",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:06:07.032Z"
+      "checkedAt": "2026-12-06T12:03:09.152Z"
     },
     {
       "sku": "15512ROADC31",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:09.698Z"
+      "checkedAt": "2026-12-06T12:03:12.388Z"
     },
     {
       "sku": "15513SNSPS1",
@@ -57,265 +57,265 @@
       "sku": "1556513MIRAMR16",
       "status": "ok",
       "available": 10,
-      "checkedAt": "2026-12-05T12:06:13.759Z"
+      "checkedAt": "2026-12-06T12:03:17.134Z"
     },
     {
       "sku": "1556513ROADH11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:16.457Z"
+      "checkedAt": "2026-12-06T12:03:20.184Z"
     },
     {
       "sku": "1556513NXGX",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:06:19.203Z"
+      "checkedAt": "2026-12-06T12:03:23.448Z"
     },
     {
       "sku": "1556514ROADH11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:21.876Z"
+      "checkedAt": "2026-12-06T12:03:26.515Z"
     },
     {
       "sku": "1556514ROADMEC99",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:24.578Z"
+      "checkedAt": "2026-12-06T12:03:29.585Z"
     },
     {
       "sku": "1557012SNEC99",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:06:27.285Z"
+      "checkedAt": "2026-12-06T12:03:32.643Z"
     },
     {
       "sku": "1557013ROADH11",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:06:29.980Z"
+      "checkedAt": "2026-12-06T12:03:35.784Z"
     },
     {
       "sku": "1557013SNEC99",
       "status": "ok",
       "available": 10,
-      "checkedAt": "2026-12-05T12:06:32.679Z"
+      "checkedAt": "2026-12-06T12:03:38.916Z"
     },
     {
       "sku": "1557013NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:35.387Z"
+      "checkedAt": "2026-12-06T12:03:42.081Z"
     },
     {
       "sku": "1557014TRACTX5",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:38.232Z"
+      "checkedAt": "2026-12-06T12:03:45.184Z"
     },
     {
       "sku": "1558013SUMMT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:40.977Z"
+      "checkedAt": "2026-12-06T12:03:48.504Z"
     },
     {
       "sku": "16513TRAN705",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:43.669Z"
+      "checkedAt": "2026-12-06T12:03:51.518Z"
     },
     {
       "sku": "16514TRAN705",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:06:46.365Z"
+      "checkedAt": "2026-12-06T12:03:54.598Z"
     },
     {
       "sku": "1655015SNP66",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:06:49.091Z"
+      "checkedAt": "2026-12-06T12:03:57.786Z"
     },
     {
       "sku": "1655015SUMDX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:06:51.851Z"
+      "checkedAt": "2026-12-06T12:04:00.892Z"
     },
     {
       "sku": "1655514GRENKINGONE",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:06:54.567Z"
+      "checkedAt": "2026-12-06T12:04:04.055Z"
     },
     {
       "sku": "1656014GODZ107",
       "status": "ok",
       "available": 18,
-      "checkedAt": "2026-12-05T12:06:57.330Z"
+      "checkedAt": "2026-12-06T12:04:07.157Z"
     },
     {
       "sku": "1656014MIRAMR16",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:07:00.024Z"
+      "checkedAt": "2026-12-06T12:04:10.474Z"
     },
     {
       "sku": "1656014NXGX",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:07:02.958Z"
+      "checkedAt": "2026-12-06T12:04:13.573Z"
     },
     {
       "sku": "1656014KMTA21",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:05.685Z"
+      "checkedAt": "2026-12-06T12:04:16.587Z"
     },
     {
       "sku": "1656015RODH11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:08.538Z"
+      "checkedAt": "2026-12-06T12:04:19.659Z"
     },
     {
       "sku": "1656513NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:11.343Z"
+      "checkedAt": "2026-12-06T12:04:23.041Z"
     },
     {
       "sku": "1656513ROADH11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:14.047Z"
+      "checkedAt": "2026-12-06T12:04:26.075Z"
     },
     {
       "sku": "1656513ELITEECOA",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:07:16.685Z"
+      "checkedAt": "2026-12-06T12:04:29.393Z"
     },
     {
       "sku": "1656514NXGX",
       "status": "ok",
-      "available": 8,
-      "checkedAt": "2026-12-05T12:07:19.445Z"
+      "available": 4,
+      "checkedAt": "2026-12-06T12:04:32.495Z"
     },
     {
       "sku": "1656514ROADH11",
       "status": "ok",
-      "available": 10,
-      "checkedAt": "2026-12-05T12:07:22.087Z"
+      "available": 9,
+      "checkedAt": "2026-12-06T12:04:35.672Z"
     },
     {
       "sku": "1656514GODRP28",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:07:24.816Z"
+      "checkedAt": "2026-12-06T12:04:38.732Z"
     },
     {
       "sku": "1656514MR166",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:27.520Z"
+      "checkedAt": "2026-12-06T12:04:41.856Z"
     },
     {
       "sku": "1657012LL70",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:30.232Z"
+      "checkedAt": "2026-12-06T12:04:44.994Z"
     },
     {
       "sku": "1657013GODRP28",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:07:32.898Z"
+      "checkedAt": "2026-12-06T12:04:48.038Z"
     },
     {
       "sku": "1657013ROADMP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:35.601Z"
+      "checkedAt": "2026-12-06T12:04:51.716Z"
     },
     {
       "sku": "1657013OURINGH7T",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:38.398Z"
+      "checkedAt": "2026-12-06T12:04:54.870Z"
     },
     {
       "sku": "1657013NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:41.122Z"
+      "checkedAt": "2026-12-06T12:04:57.960Z"
     },
     {
       "sku": "1657013RODH11",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:07:44.008Z"
+      "checkedAt": "2026-12-06T12:05:00.977Z"
     },
     {
       "sku": "1657014NXGX",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:07:46.911Z"
+      "checkedAt": "2026-12-06T12:05:04.286Z"
     },
     {
       "sku": "1657014NXNBS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:49.693Z"
+      "checkedAt": "2026-12-06T12:05:07.925Z"
     },
     {
       "sku": "1657014MIRAMR16",
       "status": "ok",
-      "available": 16,
-      "checkedAt": "2026-12-05T12:07:52.453Z"
+      "available": 14,
+      "checkedAt": "2026-12-06T12:05:11.390Z"
     },
     {
       "sku": "1658013GODRP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:07:55.134Z"
+      "checkedAt": "2026-12-06T12:05:14.755Z"
     },
     {
       "sku": "1658014ROTIONH11R",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:07:57.837Z"
+      "checkedAt": "2026-12-06T12:05:18.062Z"
     },
     {
       "sku": "1658014WESTRP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:00.504Z"
+      "checkedAt": "2026-12-06T12:05:21.255Z"
     },
     {
       "sku": "17514TRAN705",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:08:03.285Z"
+      "checkedAt": "2026-12-06T12:05:24.591Z"
     },
     {
       "sku": "1755015ROADH03",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:06.176Z"
+      "checkedAt": "2026-12-06T12:05:28.059Z"
     },
     {
       "sku": "1755515TRANH7",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:08.958Z"
+      "checkedAt": "2026-12-06T12:05:31.257Z"
     },
     {
       "sku": "1755516APT022",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:11.622Z"
+      "checkedAt": "2026-12-06T12:05:34.720Z"
     },
     {
       "sku": "1756013R29W",
@@ -327,43 +327,43 @@
       "sku": "1756014TRACMAX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:16.103Z"
+      "checkedAt": "2026-12-06T12:05:40.164Z"
     },
     {
       "sku": "1756015WARR700",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:08:18.837Z"
+      "checkedAt": "2026-12-06T12:05:43.445Z"
     },
     {
       "sku": "1756015GODRP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:21.772Z"
+      "checkedAt": "2026-12-06T12:05:47.068Z"
     },
     {
       "sku": "1756016ROADH12",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:24.514Z"
+      "checkedAt": "2026-12-06T12:05:50.572Z"
     },
     {
       "sku": "1756513LLGMAXECO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:08:27.212Z"
+      "checkedAt": "2026-12-06T12:05:53.949Z"
     },
     {
       "sku": "1756514ROADH11",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:08:30.113Z"
+      "checkedAt": "2026-12-06T12:05:57.313Z"
     },
     {
       "sku": "1756514NXGX",
       "status": "ok",
       "available": 18,
-      "checkedAt": "2026-12-05T12:08:32.820Z"
+      "checkedAt": "2026-12-06T12:06:00.919Z"
     },
     {
       "sku": "1756514FM601F",
@@ -375,337 +375,337 @@
       "sku": "1756515ROADH12",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:08:36.990Z"
+      "checkedAt": "2026-12-06T12:06:06.115Z"
     },
     {
       "sku": "1756515TRANH7",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:08:39.703Z"
+      "checkedAt": "2026-12-06T12:06:09.496Z"
     },
     {
       "sku": "1756515NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:42.663Z"
+      "checkedAt": "2026-12-06T12:06:13.159Z"
     },
     {
       "sku": "1757013NXGX",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:08:45.379Z"
+      "checkedAt": "2026-12-06T12:06:16.169Z"
     },
     {
       "sku": "1757013ROADH11",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:08:48.099Z"
+      "checkedAt": "2026-12-06T12:06:19.258Z"
     },
     {
       "sku": "1757013TRMUSECOT",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:08:50.988Z"
+      "checkedAt": "2026-12-06T12:06:23.142Z"
     },
     {
       "sku": "1757014ROADH11",
       "status": "ok",
-      "available": 6,
-      "checkedAt": "2026-12-05T12:08:53.679Z"
+      "available": 4,
+      "checkedAt": "2026-12-06T12:06:26.209Z"
     },
     {
       "sku": "1757014WESTSL369",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:08:56.423Z"
+      "checkedAt": "2026-12-06T12:06:29.254Z"
     },
     {
       "sku": "1757014CF1100C",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:08:59.099Z"
+      "checkedAt": "2026-12-06T12:06:32.624Z"
     },
     {
       "sku": "1757014NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:01.929Z"
+      "checkedAt": "2026-12-06T12:06:35.728Z"
     },
     {
       "sku": "1757014NXNBS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:04.794Z"
+      "checkedAt": "2026-12-06T12:06:38.853Z"
     },
     {
       "sku": "1757014AOTECO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:09:07.500Z"
+      "checkedAt": "2026-12-06T12:06:42.106Z"
     },
     {
       "sku": "1757014MIRA200",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:09:10.453Z"
+      "checkedAt": "2026-12-06T12:06:45.161Z"
     },
     {
       "sku": "1757014NXCT8",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:13.138Z"
+      "checkedAt": "2026-12-06T12:06:48.285Z"
     },
     {
       "sku": "1758014GODSL369AT",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:09:16.077Z"
+      "checkedAt": "2026-12-06T12:06:51.533Z"
     },
     {
       "sku": "1758014SUMAALLTE",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:09:18.809Z"
+      "checkedAt": "2026-12-06T12:06:54.623Z"
     },
     {
       "sku": "18514MIRAMR300",
       "status": "ok",
       "available": 21,
-      "checkedAt": "2026-12-05T12:09:21.700Z"
+      "checkedAt": "2026-12-06T12:06:57.914Z"
     },
     {
       "sku": "18514SUMMT",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:09:24.427Z"
+      "checkedAt": "2026-12-06T12:07:01.027Z"
     },
     {
       "sku": "18515TRAN705",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:09:27.172Z"
+      "checkedAt": "2026-12-06T12:07:04.156Z"
     },
     {
       "sku": "1854515ROTIONU11R",
       "status": "ok",
       "available": 10,
-      "checkedAt": "2026-12-05T12:09:29.940Z"
+      "checkedAt": "2026-12-06T12:07:07.285Z"
     },
     {
       "sku": "1855514TRANH7",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:32.868Z"
+      "checkedAt": "2026-12-06T12:07:10.423Z"
     },
     {
       "sku": "1855514ROADH12",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:35.724Z"
+      "checkedAt": "2026-12-06T12:07:14.032Z"
     },
     {
       "sku": "1855515TRANECO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:09:38.609Z"
+      "checkedAt": "2026-12-06T12:07:17.139Z"
     },
     {
       "sku": "1855515GODRP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:41.490Z"
+      "checkedAt": "2026-12-06T12:07:20.226Z"
     },
     {
       "sku": "1855515NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:44.313Z"
+      "checkedAt": "2026-12-06T12:07:23.246Z"
     },
     {
       "sku": "1855516ROADH12",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:09:47.007Z"
+      "checkedAt": "2026-12-06T12:07:26.324Z"
     },
     {
       "sku": "1855516RA760",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:49.798Z"
+      "checkedAt": "2026-12-06T12:07:29.462Z"
     },
     {
       "sku": "1855516SNXCS7",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:09:52.528Z"
+      "checkedAt": "2026-12-06T12:07:32.891Z"
     },
     {
       "sku": "1855516GODG118",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:55.300Z"
+      "checkedAt": "2026-12-06T12:07:36.501Z"
     },
     {
       "sku": "1855516NXNFSU1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:09:58.351Z"
+      "checkedAt": "2026-12-06T12:07:39.584Z"
     },
     {
       "sku": "1856013GRENCOLO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:01.165Z"
+      "checkedAt": "2026-12-06T12:07:43.065Z"
     },
     {
       "sku": "1856014GODG118",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:10:03.903Z"
+      "checkedAt": "2026-12-06T12:07:46.500Z"
     },
     {
       "sku": "1856014SNEC99",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:10:06.883Z"
+      "checkedAt": "2026-12-06T12:07:50.198Z"
     },
     {
       "sku": "1856014SNXCS7",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:10:09.674Z"
+      "checkedAt": "2026-12-06T12:07:53.302Z"
     },
     {
       "sku": "1856014NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:13.004Z"
+      "checkedAt": "2026-12-06T12:07:56.425Z"
     },
     {
       "sku": "1856015GODG118",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:10:16.161Z"
+      "checkedAt": "2026-12-06T12:07:59.814Z"
     },
     {
       "sku": "1856015NXGX",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:10:18.945Z"
+      "checkedAt": "2026-12-06T12:08:03.004Z"
     },
     {
       "sku": "1856015NXAH8",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:21.639Z"
+      "checkedAt": "2026-12-06T12:08:06.492Z"
     },
     {
       "sku": "1856015APALNAC",
       "status": "ok",
-      "available": 4,
-      "checkedAt": "2026-12-05T12:10:24.360Z"
+      "available": 0,
+      "checkedAt": "2026-12-06T12:08:09.810Z"
     },
     {
       "sku": "1856015TRANTECO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:10:27.035Z"
+      "checkedAt": "2026-12-06T12:08:13.111Z"
     },
     {
       "sku": "1856514NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:29.907Z"
+      "checkedAt": "2026-12-06T12:08:16.214Z"
     },
     {
       "sku": "1856514ROADH11",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:10:32.617Z"
+      "checkedAt": "2026-12-06T12:08:19.398Z"
     },
     {
       "sku": "1856514AOTECO",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:10:35.402Z"
+      "checkedAt": "2026-12-06T12:08:22.963Z"
     },
     {
       "sku": "1856515DOUBDK768",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:38.385Z"
+      "checkedAt": "2026-12-06T12:08:26.298Z"
     },
     {
       "sku": "1856515NXGX",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:10:41.192Z"
+      "checkedAt": "2026-12-06T12:08:29.447Z"
     },
     {
       "sku": "1856515NXNBHD",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:43.989Z"
+      "checkedAt": "2026-12-06T12:08:32.598Z"
     },
     {
       "sku": "1856515ROADH1292",
       "status": "ok",
       "available": 11,
-      "checkedAt": "2026-12-05T12:10:46.846Z"
+      "checkedAt": "2026-12-06T12:08:35.757Z"
     },
     {
       "sku": "1856515WARRECO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:10:49.558Z"
+      "checkedAt": "2026-12-06T12:08:38.751Z"
     },
     {
       "sku": "1856515ECOSPORTC",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:10:52.349Z"
+      "checkedAt": "2026-12-06T12:08:42.089Z"
     },
     {
       "sku": "1857013ROTIONH11R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:55.050Z"
+      "checkedAt": "2026-12-06T12:08:45.220Z"
     },
     {
       "sku": "1857013WESTZ108",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:10:57.791Z"
+      "checkedAt": "2026-12-06T12:08:48.307Z"
     },
     {
       "sku": "1857014RIRP68",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:11:00.476Z"
+      "checkedAt": "2026-12-06T12:08:51.392Z"
     },
     {
       "sku": "1857014NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:03.203Z"
+      "checkedAt": "2026-12-06T12:08:54.664Z"
     },
     {
       "sku": "1857014ROADH11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:05.911Z"
+      "checkedAt": "2026-12-06T12:08:57.859Z"
     },
     {
       "sku": "1857014SNXS7",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:11:08.726Z"
+      "checkedAt": "2026-12-06T12:09:00.809Z"
     },
     {
       "sku": "1857014SUMAAT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:11:11.521Z"
+      "checkedAt": "2026-12-06T12:09:03.901Z"
     },
     {
       "sku": "19514ANZARR6LR",
@@ -717,229 +717,229 @@
       "sku": "19515MR300",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:11:15.617Z"
+      "checkedAt": "2026-12-06T12:09:08.528Z"
     },
     {
       "sku": "19515SUMAALL",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:11:18.285Z"
+      "checkedAt": "2026-12-06T12:09:11.573Z"
     },
     {
       "sku": "19515ROADC31",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:11:20.965Z"
+      "checkedAt": "2026-12-06T12:09:14.627Z"
     },
     {
       "sku": "1954017COMF700",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:11:23.732Z"
+      "checkedAt": "2026-12-06T12:09:17.667Z"
     },
     {
       "sku": "1954017SUNY",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:11:26.446Z"
+      "checkedAt": "2026-12-06T12:09:20.731Z"
     },
     {
       "sku": "1954515ROADH12",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:11:29.121Z"
+      "checkedAt": "2026-12-06T12:09:23.692Z"
     },
     {
       "sku": "1954515WNSP026",
       "status": "ok",
       "available": 16,
-      "checkedAt": "2026-12-05T12:11:31.873Z"
+      "checkedAt": "2026-12-06T12:09:26.732Z"
     },
     {
       "sku": "1954516ROADH12",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:34.536Z"
+      "checkedAt": "2026-12-06T12:09:29.654Z"
     },
     {
       "sku": "1954516TRAND1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:37.223Z"
+      "checkedAt": "2026-12-06T12:09:32.677Z"
     },
     {
       "sku": "1954517SNUHP08",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:11:39.925Z"
+      "checkedAt": "2026-12-06T12:09:35.760Z"
     },
     {
       "sku": "1955015NXGX",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:11:42.659Z"
+      "checkedAt": "2026-12-06T12:09:38.819Z"
     },
     {
       "sku": "1955015APALNAC4G",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:45.365Z"
+      "checkedAt": "2026-12-06T12:09:41.851Z"
     },
     {
       "sku": "1955015ROADH12",
       "status": "ok",
       "available": 11,
-      "checkedAt": "2026-12-05T12:11:48.039Z"
+      "checkedAt": "2026-12-06T12:09:44.870Z"
     },
     {
       "sku": "1955015SNEC99",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:50.716Z"
+      "checkedAt": "2026-12-06T12:09:47.949Z"
     },
     {
       "sku": "1955015SUMADR1",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:11:53.384Z"
+      "checkedAt": "2026-12-06T12:09:51.054Z"
     },
     {
       "sku": "1955015SUMADRIFTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:11:56.055Z"
+      "checkedAt": "2026-12-06T12:09:54.097Z"
     },
     {
       "sku": "1955015WLSPRAC",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:11:58.729Z"
+      "checkedAt": "2026-12-06T12:09:57.047Z"
     },
     {
       "sku": "1955016OURINGH7T",
       "status": "ok",
-      "available": 8,
-      "checkedAt": "2026-12-05T12:12:01.472Z"
+      "available": 6,
+      "checkedAt": "2026-12-06T12:10:00.105Z"
     },
     {
       "sku": "1955016SUMADRIFTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:04.265Z"
+      "checkedAt": "2026-12-06T12:10:03.141Z"
     },
     {
       "sku": "1955016NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:06.952Z"
+      "checkedAt": "2026-12-06T12:10:06.268Z"
     },
     {
       "sku": "1955016KMKH25",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:09.650Z"
+      "checkedAt": "2026-12-06T12:10:09.309Z"
     },
     {
       "sku": "1955016GODRP28",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:12:12.671Z"
+      "checkedAt": "2026-12-06T12:10:12.307Z"
     },
     {
       "sku": "1955510WR301W",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:12:15.383Z"
+      "checkedAt": "2026-12-06T12:10:15.387Z"
     },
     {
       "sku": "1955515ASTRARR2R",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:12:18.149Z"
+      "checkedAt": "2026-12-06T12:10:18.379Z"
     },
     {
       "sku": "1955515GODRP28",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:12:20.797Z"
+      "checkedAt": "2026-12-06T12:10:21.508Z"
     },
     {
       "sku": "1955515NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:23.660Z"
+      "checkedAt": "2026-12-06T12:10:24.571Z"
     },
     {
       "sku": "1955515APOLLO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:26.339Z"
+      "checkedAt": "2026-12-06T12:10:27.583Z"
     },
     {
       "sku": "1955515SNEC99",
       "status": "ok",
       "available": 11,
-      "checkedAt": "2026-12-05T12:12:29.015Z"
+      "checkedAt": "2026-12-06T12:10:30.676Z"
     },
     {
       "sku": "1955515RIRP68",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:12:31.736Z"
+      "checkedAt": "2026-12-06T12:10:33.760Z"
     },
     {
       "sku": "1955515SUMADR1",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:12:34.456Z"
+      "checkedAt": "2026-12-06T12:10:36.855Z"
     },
     {
       "sku": "1955515SUMADRIFTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:37.427Z"
+      "checkedAt": "2026-12-06T12:10:40.102Z"
     },
     {
       "sku": "1955515WLSPRAC",
       "status": "ok",
       "available": 10,
-      "checkedAt": "2026-12-05T12:12:40.310Z"
+      "checkedAt": "2026-12-06T12:10:43.223Z"
     },
     {
       "sku": "1955516NXGX",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:12:43.014Z"
+      "checkedAt": "2026-12-06T12:10:46.201Z"
     },
     {
       "sku": "1955516YOKOES32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:12:45.784Z"
+      "checkedAt": "2026-12-06T12:10:49.242Z"
     },
     {
       "sku": "1955516ASTRARR2R",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:12:48.584Z"
+      "checkedAt": "2026-12-06T12:10:52.366Z"
     },
     {
       "sku": "1955516ROADH1291V",
       "status": "ok",
-      "available": 7,
-      "checkedAt": "2026-12-05T12:12:51.324Z"
+      "available": 6,
+      "checkedAt": "2026-12-06T12:10:55.459Z"
     },
     {
       "sku": "1955516SNEC99",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:12:54.175Z"
+      "checkedAt": "2026-12-06T12:10:58.458Z"
     },
     {
       "sku": "1955516GODRP28",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:12:56.862Z"
+      "checkedAt": "2026-12-06T12:11:01.703Z"
     },
     {
       "sku": "1955520SNLZ56",
@@ -951,337 +951,337 @@
       "sku": "1956014ROADH11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:02.471Z"
+      "checkedAt": "2026-12-06T12:11:07.983Z"
     },
     {
       "sku": "1956014TRANH7",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:05.423Z"
+      "checkedAt": "2026-12-06T12:11:11.167Z"
     },
     {
       "sku": "1956015NXGX",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:13:08.077Z"
+      "checkedAt": "2026-12-06T12:11:14.289Z"
     },
     {
       "sku": "1956015GODRP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:10.850Z"
+      "checkedAt": "2026-12-06T12:11:17.308Z"
     },
     {
       "sku": "1956015SNEC99",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:13:13.540Z"
+      "checkedAt": "2026-12-06T12:11:20.383Z"
     },
     {
       "sku": "1956015ROADH12",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:16.256Z"
+      "checkedAt": "2026-12-06T12:11:23.596Z"
     },
     {
       "sku": "1956016TRANTOURH7",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:13:18.886Z"
+      "checkedAt": "2026-12-06T12:11:26.610Z"
     },
     {
       "sku": "1956016COMF",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:13:21.562Z"
+      "checkedAt": "2026-12-06T12:11:29.672Z"
     },
     {
       "sku": "1956016KMES31",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:24.219Z"
+      "checkedAt": "2026-12-06T12:11:32.830Z"
     },
     {
       "sku": "1956016ROADMP9",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:13:26.885Z"
+      "checkedAt": "2026-12-06T12:11:35.971Z"
     },
     {
       "sku": "1956515NXAH5",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:13:29.556Z"
+      "checkedAt": "2026-12-06T12:11:38.985Z"
     },
     {
       "sku": "1956515NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:32.214Z"
+      "checkedAt": "2026-12-06T12:11:42.117Z"
     },
     {
       "sku": "1956515KMES31",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:34.946Z"
+      "checkedAt": "2026-12-06T12:11:45.385Z"
     },
     {
       "sku": "1956515ROADH12V",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:13:37.684Z"
+      "checkedAt": "2026-12-06T12:11:48.427Z"
     },
     {
       "sku": "1956515APALNAC4G",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:40.384Z"
+      "checkedAt": "2026-12-06T12:11:51.546Z"
     },
     {
       "sku": "1956515MINNP03",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:13:43.090Z"
+      "checkedAt": "2026-12-06T12:11:54.601Z"
     },
     {
       "sku": "1956515GODRP28",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:45.767Z"
+      "checkedAt": "2026-12-06T12:11:57.656Z"
     },
     {
       "sku": "1956515RIRP68",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:48.442Z"
+      "checkedAt": "2026-12-06T12:12:00.850Z"
     },
     {
       "sku": "1957014RIRP68",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:51.112Z"
+      "checkedAt": "2026-12-06T12:12:04.047Z"
     },
     {
       "sku": "1957014NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:13:53.796Z"
+      "checkedAt": "2026-12-06T12:12:07.129Z"
     },
     {
       "sku": "1957015COMF350",
       "status": "ok",
       "available": 13,
-      "checkedAt": "2026-12-05T12:13:56.474Z"
+      "checkedAt": "2026-12-06T12:12:10.470Z"
     },
     {
       "sku": "1957516MRR30",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:13:59.188Z"
+      "checkedAt": "2026-12-06T12:12:13.591Z"
     },
     {
       "sku": "2054017ROADMPAS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:01.866Z"
+      "checkedAt": "2026-12-06T12:12:16.514Z"
     },
     {
       "sku": "2054017COMFPURES",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:14:04.534Z"
+      "checkedAt": "2026-12-06T12:12:19.791Z"
     },
     {
       "sku": "2054018ROTRU01",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:07.249Z"
+      "checkedAt": "2026-12-06T12:12:22.821Z"
     },
     {
       "sku": "2054516GODSA57",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:09.922Z"
+      "checkedAt": "2026-12-06T12:12:25.894Z"
     },
     {
       "sku": "2054516ROADH12",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:14:12.600Z"
+      "checkedAt": "2026-12-06T12:12:29.054Z"
     },
     {
       "sku": "2054517GODSA57",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:14:15.255Z"
+      "checkedAt": "2026-12-06T12:12:32.026Z"
     },
     {
       "sku": "2054517ROADU11",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:14:17.903Z"
+      "checkedAt": "2026-12-06T12:12:34.972Z"
     },
     {
       "sku": "2054517COMFPS",
       "status": "ok",
       "available": 9,
-      "checkedAt": "2026-12-05T12:14:20.599Z"
+      "checkedAt": "2026-12-06T12:12:37.982Z"
     },
     {
       "sku": "2054517RIRP68",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:14:23.343Z"
+      "checkedAt": "2026-12-06T12:12:41.288Z"
     },
     {
       "sku": "2054517NXNFSU1",
       "status": "ok",
       "available": 20,
-      "checkedAt": "2026-12-05T12:14:26.020Z"
+      "checkedAt": "2026-12-06T12:12:44.512Z"
     },
     {
       "sku": "2055015GRENCOLO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:14:28.707Z"
+      "checkedAt": "2026-12-06T12:12:47.723Z"
     },
     {
       "sku": "2055016ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:31.356Z"
+      "checkedAt": "2026-12-06T12:12:50.790Z"
     },
     {
       "sku": "2055016SNEC99",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:14:34.008Z"
+      "checkedAt": "2026-12-06T12:12:53.891Z"
     },
     {
       "sku": "2055016SUMADRIFTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:36.686Z"
+      "checkedAt": "2026-12-06T12:12:56.966Z"
     },
     {
       "sku": "2055017ROADRFT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:14:39.367Z"
+      "checkedAt": "2026-12-06T12:13:00.018Z"
     },
     {
       "sku": "2055017COMFPUR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:42.054Z"
+      "checkedAt": "2026-12-06T12:13:03.129Z"
     },
     {
       "sku": "2055017PU90",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:14:44.768Z"
+      "checkedAt": "2026-12-06T12:13:06.256Z"
     },
     {
       "sku": "2055017RIRP68",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:47.582Z"
+      "checkedAt": "2026-12-06T12:13:09.349Z"
     },
     {
       "sku": "2055017YOKOES32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:50.294Z"
+      "checkedAt": "2026-12-06T12:13:12.392Z"
     },
     {
       "sku": "2055515COMF510",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:14:52.980Z"
+      "checkedAt": "2026-12-06T12:13:15.592Z"
     },
     {
       "sku": "2055516NXAH5",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:55.687Z"
+      "checkedAt": "2026-12-06T12:13:18.541Z"
     },
     {
       "sku": "2055516NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:14:58.370Z"
+      "checkedAt": "2026-12-06T12:13:21.496Z"
     },
     {
       "sku": "2055516YOKOES32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:01.054Z"
+      "checkedAt": "2026-12-06T12:13:24.451Z"
     },
     {
       "sku": "2055516KMES31",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:03.959Z"
+      "checkedAt": "2026-12-06T12:13:27.549Z"
     },
     {
       "sku": "2055516NU11RFTR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:06.793Z"
+      "checkedAt": "2026-12-06T12:13:30.483Z"
     },
     {
       "sku": "2055516SNEC99",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:15:09.538Z"
+      "checkedAt": "2026-12-06T12:13:33.536Z"
     },
     {
       "sku": "2055516GODG118",
       "status": "ok",
       "available": 11,
-      "checkedAt": "2026-12-05T12:15:12.215Z"
+      "checkedAt": "2026-12-06T12:13:36.552Z"
     },
     {
       "sku": "2055516PIRP400",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:14.946Z"
+      "checkedAt": "2026-12-06T12:13:39.531Z"
     },
     {
       "sku": "2055516MICHP5",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:17.670Z"
+      "checkedAt": "2026-12-06T12:13:42.552Z"
     },
     {
       "sku": "2055516APOLLO",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:15:20.345Z"
+      "checkedAt": "2026-12-06T12:13:45.527Z"
     },
     {
       "sku": "2055516APALNAC",
       "status": "ok",
       "available": 24,
-      "checkedAt": "2026-12-05T12:15:23.043Z"
+      "checkedAt": "2026-12-06T12:13:48.537Z"
     },
     {
       "sku": "2055517SNUHP08",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:15:25.865Z"
+      "checkedAt": "2026-12-06T12:13:51.563Z"
     },
     {
       "sku": "2055517KMHS63",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:28.616Z"
+      "checkedAt": "2026-12-06T12:13:54.834Z"
     },
     {
       "sku": "2055517NXNFSU1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:31.421Z"
+      "checkedAt": "2026-12-06T12:13:57.763Z"
     },
     {
       "sku": "2055519SNLZ56",
@@ -1293,103 +1293,103 @@
       "sku": "20516LLCRAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:36.908Z"
+      "checkedAt": "2026-12-06T12:14:03.791Z"
     },
     {
       "sku": "2056014TRANH7",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:39.601Z"
+      "checkedAt": "2026-12-06T12:14:06.814Z"
     },
     {
       "sku": "2056015NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:42.268Z"
+      "checkedAt": "2026-12-06T12:14:09.753Z"
     },
     {
       "sku": "2056015RAUFFR2",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:15:44.941Z"
+      "checkedAt": "2026-12-06T12:14:12.741Z"
     },
     {
       "sku": "2056015COMFECOSP",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:15:47.580Z"
+      "checkedAt": "2026-12-06T12:14:15.813Z"
     },
     {
       "sku": "2056015GODG118",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:50.221Z"
+      "checkedAt": "2026-12-06T12:14:18.783Z"
     },
     {
       "sku": "2056015GOODYEAR",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:15:52.893Z"
+      "checkedAt": "2026-12-06T12:14:21.822Z"
     },
     {
       "sku": "2056015SUMAAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:15:55.548Z"
+      "checkedAt": "2026-12-06T12:14:24.859Z"
     },
     {
       "sku": "2056016GODG118",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:15:58.229Z"
+      "checkedAt": "2026-12-06T12:14:27.833Z"
     },
     {
       "sku": "2056016GODSL369",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:00.943Z"
+      "checkedAt": "2026-12-06T12:14:30.753Z"
     },
     {
       "sku": "2056016GODRP28",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:16:03.699Z"
+      "checkedAt": "2026-12-06T12:14:33.829Z"
     },
     {
       "sku": "2056016NDERPH08P",
       "status": "ok",
-      "available": 2,
-      "checkedAt": "2026-12-05T12:16:06.334Z"
+      "available": 1,
+      "checkedAt": "2026-12-06T12:14:36.807Z"
     },
     {
       "sku": "2056016RISRP68",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:16:08.958Z"
+      "checkedAt": "2026-12-06T12:14:39.802Z"
     },
     {
       "sku": "2056016KMES31",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:11.631Z"
+      "checkedAt": "2026-12-06T12:14:42.775Z"
     },
     {
       "sku": "2056016YOKOES32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:14.335Z"
+      "checkedAt": "2026-12-06T12:14:45.939Z"
     },
     {
       "sku": "2056016NXNBDHP",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:16:17.056Z"
+      "checkedAt": "2026-12-06T12:14:49.017Z"
     },
     {
       "sku": "2056515ROADH12",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:19.721Z"
+      "checkedAt": "2026-12-06T12:14:51.955Z"
     },
     {
       "sku": "2056515RENUSECOT",
@@ -1401,109 +1401,109 @@
       "sku": "2056515DSPT1",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:16:23.742Z"
+      "checkedAt": "2026-12-06T12:14:56.520Z"
     },
     {
       "sku": "2056515KMKH27",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:26.418Z"
+      "checkedAt": "2026-12-06T12:14:59.587Z"
     },
     {
       "sku": "2056515SUMAALLTE",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:16:29.099Z"
+      "checkedAt": "2026-12-06T12:15:02.861Z"
     },
     {
       "sku": "2056516APTRL106",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:16:31.753Z"
+      "checkedAt": "2026-12-06T12:15:06.141Z"
     },
     {
       "sku": "2056516NXCT8",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:34.431Z"
+      "checkedAt": "2026-12-06T12:15:10.259Z"
     },
     {
       "sku": "2056516COMFECOSP",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:37.099Z"
+      "checkedAt": "2026-12-06T12:15:14.118Z"
     },
     {
       "sku": "2056516NDERPH08P",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:39.775Z"
+      "checkedAt": "2026-12-06T12:15:17.495Z"
     },
     {
       "sku": "2056516KMHS63",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:42.497Z"
+      "checkedAt": "2026-12-06T12:15:20.596Z"
     },
     {
       "sku": "2056516YOKOES32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:45.181Z"
+      "checkedAt": "2026-12-06T12:15:24.108Z"
     },
     {
       "sku": "2056516NXCX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:47.930Z"
+      "checkedAt": "2026-12-06T12:15:27.334Z"
     },
     {
       "sku": "2057014NDERPH08P",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:50.644Z"
+      "checkedAt": "2026-12-06T12:15:30.905Z"
     },
     {
       "sku": "2057015MIRAMR30",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:16:53.350Z"
+      "checkedAt": "2026-12-06T12:15:34.119Z"
     },
     {
       "sku": "2057015SUMAAIN",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:56.013Z"
+      "checkedAt": "2026-12-06T12:15:37.381Z"
     },
     {
       "sku": "2057015STMT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:16:58.708Z"
+      "checkedAt": "2026-12-06T12:15:40.975Z"
     },
     {
       "sku": "2057015SNXS7",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:17:01.405Z"
+      "checkedAt": "2026-12-06T12:15:44.072Z"
     },
     {
       "sku": "2057015NXGX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:04.125Z"
+      "checkedAt": "2026-12-06T12:15:47.211Z"
     },
     {
       "sku": "2057514COMCF350",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:06.823Z"
+      "checkedAt": "2026-12-06T12:15:50.821Z"
     },
     {
       "sku": "2057515COMCF350",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:17:09.512Z"
+      "checkedAt": "2026-12-06T12:15:54.140Z"
     },
     {
       "sku": "2057516CKINGG326",
@@ -1515,25 +1515,25 @@
       "sku": "2057516CONT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:13.709Z"
+      "checkedAt": "2026-12-06T12:15:58.902Z"
     },
     {
       "sku": "20575175KAPHS205",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:17:16.445Z"
+      "checkedAt": "2026-12-06T12:16:02.226Z"
     },
     {
       "sku": "2153518ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:19.116Z"
+      "checkedAt": "2026-12-06T12:16:05.505Z"
     },
     {
       "sku": "2153518ROADMUHP08",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:17:21.810Z"
+      "checkedAt": "2026-12-06T12:16:08.682Z"
     },
     {
       "sku": "2153519SNUHP08",
@@ -1545,295 +1545,295 @@
       "sku": "2154017RODDU71",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:27.228Z"
+      "checkedAt": "2026-12-06T12:16:15.217Z"
     },
     {
       "sku": "2154018FORZARR4R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:30.012Z"
+      "checkedAt": "2026-12-06T12:16:18.252Z"
     },
     {
       "sku": "2154018ROADU11",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:17:32.729Z"
+      "checkedAt": "2026-12-06T12:16:21.646Z"
     },
     {
       "sku": "2154018ROADDU71",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:35.496Z"
+      "checkedAt": "2026-12-06T12:16:24.682Z"
     },
     {
       "sku": "2154516ROADMUHP08",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:17:38.162Z"
+      "checkedAt": "2026-12-06T12:16:28.249Z"
     },
     {
       "sku": "2154517COMFPS",
       "status": "ok",
       "available": 20,
-      "checkedAt": "2026-12-05T12:17:40.860Z"
+      "checkedAt": "2026-12-06T12:16:31.433Z"
     },
     {
       "sku": "2154517NXNFSUR4G",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:43.538Z"
+      "checkedAt": "2026-12-06T12:16:34.721Z"
     },
     {
       "sku": "2154517DZ102",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:46.252Z"
+      "checkedAt": "2026-12-06T12:16:37.785Z"
     },
     {
       "sku": "2154517GOLRP68",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:48.959Z"
+      "checkedAt": "2026-12-06T12:16:41.050Z"
     },
     {
       "sku": "2154517ROADU11",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:17:51.653Z"
+      "checkedAt": "2026-12-06T12:16:44.172Z"
     },
     {
       "sku": "2154517SUMADRIFTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:54.399Z"
+      "checkedAt": "2026-12-06T12:16:47.331Z"
     },
     {
       "sku": "2154517WNSPRAC",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:17:57.135Z"
+      "checkedAt": "2026-12-06T12:16:50.601Z"
     },
     {
       "sku": "2154517NXSU1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:17:59.857Z"
+      "checkedAt": "2026-12-06T12:16:53.683Z"
     },
     {
       "sku": "2154518ROADU11",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:18:02.557Z"
+      "checkedAt": "2026-12-06T12:16:57.180Z"
     },
     {
       "sku": "2154518TIONDU71R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:05.276Z"
+      "checkedAt": "2026-12-06T12:17:00.143Z"
     },
     {
       "sku": "2154518SNUHP08",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:08.001Z"
+      "checkedAt": "2026-12-06T12:17:04.013Z"
     },
     {
       "sku": "2155013ROADH03",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:10.653Z"
+      "checkedAt": "2026-12-06T12:17:06.999Z"
     },
     {
       "sku": "2155017NXAH8",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:18:13.314Z"
+      "checkedAt": "2026-12-06T12:17:10.361Z"
     },
     {
       "sku": "2155017RENUSECOT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:18:15.997Z"
+      "checkedAt": "2026-12-06T12:17:13.341Z"
     },
     {
       "sku": "2155017RODDU71",
       "status": "ok",
-      "available": 8,
-      "checkedAt": "2026-12-05T12:18:18.695Z"
+      "available": 6,
+      "checkedAt": "2026-12-06T12:17:16.428Z"
     },
     {
       "sku": "2155018SNLZ56",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:18:21.431Z"
+      "checkedAt": "2026-12-06T12:17:19.608Z"
     },
     {
       "sku": "2155516NXNFSU4",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:24.120Z"
+      "checkedAt": "2026-12-06T12:17:22.907Z"
     },
     {
       "sku": "2155516GRENKP1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:26.851Z"
+      "checkedAt": "2026-12-06T12:17:26.182Z"
     },
     {
       "sku": "2155516ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:29.534Z"
+      "checkedAt": "2026-12-06T12:17:29.637Z"
     },
     {
       "sku": "2155517R32W",
       "status": "ok",
       "available": 9,
-      "checkedAt": "2026-12-05T12:18:32.243Z"
+      "checkedAt": "2026-12-06T12:17:32.706Z"
     },
     {
       "sku": "2155517COMPUR",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:18:34.935Z"
+      "checkedAt": "2026-12-06T12:17:36.260Z"
     },
     {
       "sku": "2155517NXNFSU1",
       "status": "ok",
-      "available": 4,
-      "checkedAt": "2026-12-05T12:18:37.634Z"
+      "available": 2,
+      "checkedAt": "2026-12-06T12:17:39.386Z"
     },
     {
       "sku": "2155518COMFPUR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:40.334Z"
+      "checkedAt": "2026-12-06T12:17:42.930Z"
     },
     {
       "sku": "2155518SR1HPW",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:43.033Z"
+      "checkedAt": "2026-12-06T12:17:46.281Z"
     },
     {
       "sku": "2155518APAP",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:18:45.719Z"
+      "checkedAt": "2026-12-06T12:17:49.436Z"
     },
     {
       "sku": "2156015SNP66",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:48.391Z"
+      "checkedAt": "2026-12-06T12:17:53.335Z"
     },
     {
       "sku": "2156016NXPV",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:18:51.078Z"
+      "checkedAt": "2026-12-06T12:17:56.597Z"
     },
     {
       "sku": "2156016APALNAC4GS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:53.822Z"
+      "checkedAt": "2026-12-06T12:17:59.830Z"
     },
     {
       "sku": "2156016RAUFR2",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:56.557Z"
+      "checkedAt": "2026-12-06T12:18:03.243Z"
     },
     {
       "sku": "2156016COMFPS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:18:59.222Z"
+      "checkedAt": "2026-12-06T12:18:06.772Z"
     },
     {
       "sku": "2156016SNP9",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:19:01.930Z"
+      "checkedAt": "2026-12-06T12:18:10.164Z"
     },
     {
       "sku": "2156017COMFCF11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:04.750Z"
+      "checkedAt": "2026-12-06T12:18:13.408Z"
     },
     {
       "sku": "2156017APAP",
       "status": "ok",
       "available": 18,
-      "checkedAt": "2026-12-05T12:19:07.420Z"
+      "checkedAt": "2026-12-06T12:18:16.780Z"
     },
     {
       "sku": "2156017YOKOES32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:10.192Z"
+      "checkedAt": "2026-12-06T12:18:19.867Z"
     },
     {
       "sku": "2156017WR9001",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:12.902Z"
+      "checkedAt": "2026-12-06T12:18:22.822Z"
     },
     {
       "sku": "2156017COMFCF35",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:15.586Z"
+      "checkedAt": "2026-12-06T12:18:25.773Z"
     },
     {
       "sku": "2156017QUESTC02R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:18.286Z"
+      "checkedAt": "2026-12-06T12:18:28.767Z"
     },
     {
       "sku": "2156017WARRSR1HP",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:19:21.011Z"
+      "checkedAt": "2026-12-06T12:18:31.834Z"
     },
     {
       "sku": "2156017NXGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:23.797Z"
+      "checkedAt": "2026-12-06T12:18:34.894Z"
     },
     {
       "sku": "2156017GODSU318",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:26.476Z"
+      "checkedAt": "2026-12-06T12:18:37.931Z"
     },
     {
       "sku": "2156516GRENMAGA",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:29.212Z"
+      "checkedAt": "2026-12-06T12:18:40.931Z"
     },
     {
       "sku": "2156516ROADCO2",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:31.958Z"
+      "checkedAt": "2026-12-06T12:18:43.872Z"
     },
     {
       "sku": "2156516NXCT8",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:34.852Z"
+      "checkedAt": "2026-12-06T12:18:46.783Z"
     },
     {
       "sku": "2156516ROADH12",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:19:37.592Z"
+      "checkedAt": "2026-12-06T12:18:49.704Z"
     },
     {
       "sku": "2156516TRANTOURH7",
@@ -1845,127 +1845,127 @@
       "sku": "2156516SNXS7",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:19:41.606Z"
+      "checkedAt": "2026-12-06T12:18:54.275Z"
     },
     {
       "sku": "2156516NXGX",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:19:44.542Z"
+      "checkedAt": "2026-12-06T12:18:57.327Z"
     },
     {
       "sku": "2156517NXCTX",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:19:47.258Z"
+      "checkedAt": "2026-12-06T12:19:00.244Z"
     },
     {
       "sku": "2156517ROADH12",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:50.156Z"
+      "checkedAt": "2026-12-06T12:19:03.263Z"
     },
     {
       "sku": "2157015SNXS7",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:52.892Z"
+      "checkedAt": "2026-12-06T12:19:06.213Z"
     },
     {
       "sku": "2157015SUMAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:19:55.924Z"
+      "checkedAt": "2026-12-06T12:19:09.263Z"
     },
     {
       "sku": "2157015ROADMP9",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:19:58.639Z"
+      "checkedAt": "2026-12-06T12:19:12.256Z"
     },
     {
       "sku": "2157016ROADT01",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:01.476Z"
+      "checkedAt": "2026-12-06T12:19:15.375Z"
     },
     {
       "sku": "2157016WZR505T",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:04.391Z"
+      "checkedAt": "2026-12-06T12:19:18.386Z"
     },
     {
       "sku": "2157016RAUR6L",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:20:07.487Z"
+      "checkedAt": "2026-12-06T12:19:21.381Z"
     },
     {
       "sku": "2157016NXCP521",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:20:10.787Z"
+      "checkedAt": "2026-12-06T12:19:24.389Z"
     },
     {
       "sku": "2157016LENSL500",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:20:13.574Z"
+      "checkedAt": "2026-12-06T12:19:27.449Z"
     },
     {
       "sku": "2157514MIL818AT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:16.736Z"
+      "checkedAt": "2026-12-06T12:19:30.553Z"
     },
     {
       "sku": "2157514WR078",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:19.471Z"
+      "checkedAt": "2026-12-06T12:19:33.595Z"
     },
     {
       "sku": "2157515MR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:22.295Z"
+      "checkedAt": "2026-12-06T12:19:36.635Z"
     },
     {
       "sku": "2157515GODSL369AT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:25.020Z"
+      "checkedAt": "2026-12-06T12:19:39.743Z"
     },
     {
       "sku": "2157515ONAT887",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:20:27.751Z"
+      "checkedAt": "2026-12-06T12:19:42.807Z"
     },
     {
       "sku": "2157516RACERF19R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:30.521Z"
+      "checkedAt": "2026-12-06T12:19:45.915Z"
     },
     {
       "sku": "2157516CF350C",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:33.255Z"
+      "checkedAt": "2026-12-06T12:19:49.036Z"
     },
     {
       "sku": "2157516NXCTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:36.247Z"
+      "checkedAt": "2026-12-06T12:19:52.100Z"
     },
     {
       "sku": "21575175MF126",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:20:39.532Z"
+      "checkedAt": "2026-12-06T12:19:55.067Z"
     },
     {
       "sku": "2253519SNUHP08",
@@ -1977,115 +1977,115 @@
       "sku": "2254018MINM06RFT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:45.376Z"
+      "checkedAt": "2026-12-06T12:20:01.391Z"
     },
     {
       "sku": "2254018ROADU11",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:20:48.296Z"
+      "checkedAt": "2026-12-06T12:20:05.330Z"
     },
     {
       "sku": "2254018COMPS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:50.998Z"
+      "checkedAt": "2026-12-06T12:20:09.067Z"
     },
     {
       "sku": "2254018SNUH08",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:54.030Z"
+      "checkedAt": "2026-12-06T12:20:12.440Z"
     },
     {
       "sku": "2254018WLSPRAC",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:20:56.844Z"
+      "checkedAt": "2026-12-06T12:20:15.856Z"
     },
     {
       "sku": "2254019ROADRXRFT",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:20:59.560Z"
+      "checkedAt": "2026-12-06T12:20:19.211Z"
     },
     {
       "sku": "2254019TIODU71R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:02.291Z"
+      "checkedAt": "2026-12-06T12:20:22.296Z"
     },
     {
       "sku": "2254517ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:05.055Z"
+      "checkedAt": "2026-12-06T12:20:25.429Z"
     },
     {
       "sku": "2254517COMPS",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:21:07.767Z"
+      "checkedAt": "2026-12-06T12:20:28.546Z"
     },
     {
       "sku": "2254517APTRFT",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:21:10.711Z"
+      "checkedAt": "2026-12-06T12:20:31.846Z"
     },
     {
       "sku": "2254517RIRP68",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:13.437Z"
+      "checkedAt": "2026-12-06T12:20:35.168Z"
     },
     {
       "sku": "2254518BRRFT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:16.577Z"
+      "checkedAt": "2026-12-06T12:20:38.565Z"
     },
     {
       "sku": "2254518GLEL300L",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:19.345Z"
+      "checkedAt": "2026-12-06T12:20:41.905Z"
     },
     {
       "sku": "2254518ROADU11RFT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:22.116Z"
+      "checkedAt": "2026-12-06T12:20:45.061Z"
     },
     {
       "sku": "2254518WARR35",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:24.839Z"
+      "checkedAt": "2026-12-06T12:20:48.312Z"
     },
     {
       "sku": "2254519SAFYM06M",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:21:27.586Z"
+      "checkedAt": "2026-12-06T12:20:51.689Z"
     },
     {
       "sku": "2254519COMPURESPEED",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:30.367Z"
+      "checkedAt": "2026-12-06T12:20:54.818Z"
     },
     {
       "sku": "2255015SRRAINTAS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:33.122Z"
+      "checkedAt": "2026-12-06T12:20:57.953Z"
     },
     {
       "sku": "2255016SNUHP08",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:35.959Z"
+      "checkedAt": "2026-12-06T12:21:01.443Z"
     },
     {
       "sku": "2255017RENUSECOT",
@@ -2097,13 +2097,13 @@
       "sku": "2255017ROADU11",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:21:40.063Z"
+      "checkedAt": "2026-12-06T12:21:06.731Z"
     },
     {
       "sku": "2255017ROADU11RFT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:21:43.103Z"
+      "checkedAt": "2026-12-06T12:21:10.094Z"
     },
     {
       "sku": "2255017SNLZRFT",
@@ -2115,259 +2115,259 @@
       "sku": "2255018SNL56",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:21:48.558Z"
+      "checkedAt": "2026-12-06T12:21:16.760Z"
     },
     {
       "sku": "2255018NXGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:51.281Z"
+      "checkedAt": "2026-12-06T12:21:20.013Z"
     },
     {
       "sku": "2255018ROADU01",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:21:54.216Z"
+      "checkedAt": "2026-12-06T12:21:23.036Z"
     },
     {
       "sku": "2255019ROTRU01",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:21:56.889Z"
+      "checkedAt": "2026-12-06T12:21:26.443Z"
     },
     {
       "sku": "2255516ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:21:59.587Z"
+      "checkedAt": "2026-12-06T12:21:29.836Z"
     },
     {
       "sku": "2255517WARR32",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:02.266Z"
+      "checkedAt": "2026-12-06T12:21:32.975Z"
     },
     {
       "sku": "2255517ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:05.009Z"
+      "checkedAt": "2026-12-06T12:21:36.093Z"
     },
     {
       "sku": "2255517NXNFQX",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:22:07.721Z"
+      "checkedAt": "2026-12-06T12:21:39.176Z"
     },
     {
       "sku": "2255518COMF100",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:10.528Z"
+      "checkedAt": "2026-12-06T12:21:42.398Z"
     },
     {
       "sku": "2255518SR1HPW",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:22:13.301Z"
+      "checkedAt": "2026-12-06T12:21:45.613Z"
     },
     {
       "sku": "2255518PURESPEEDC",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:16.032Z"
+      "checkedAt": "2026-12-06T12:21:48.622Z"
     },
     {
       "sku": "2255518YOKOG055",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:18.756Z"
+      "checkedAt": "2026-12-06T12:21:52.107Z"
     },
     {
       "sku": "2255518NXNFRU1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:21.447Z"
+      "checkedAt": "2026-12-06T12:21:55.511Z"
     },
     {
       "sku": "2255518RIRP68",
       "status": "ok",
       "available": 12,
-      "checkedAt": "2026-12-05T12:22:24.140Z"
+      "checkedAt": "2026-12-06T12:21:58.751Z"
     },
     {
       "sku": "2255519NXGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:26.787Z"
+      "checkedAt": "2026-12-06T12:22:02.311Z"
     },
     {
       "sku": "2255519RUFR4",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:22:29.475Z"
+      "checkedAt": "2026-12-06T12:22:05.387Z"
     },
     {
       "sku": "2256016SNEC99",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:32.181Z"
+      "checkedAt": "2026-12-06T12:22:08.597Z"
     },
     {
       "sku": "2256017ROADT02",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:22:34.888Z"
+      "checkedAt": "2026-12-06T12:22:11.581Z"
     },
     {
       "sku": "2256017GRENMAGA",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:37.636Z"
+      "checkedAt": "2026-12-06T12:22:14.602Z"
     },
     {
       "sku": "2256017RAUFR2",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:40.372Z"
+      "checkedAt": "2026-12-06T12:22:17.544Z"
     },
     {
       "sku": "2256017YOKOG055",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:43.105Z"
+      "checkedAt": "2026-12-06T12:22:20.638Z"
     },
     {
       "sku": "2256017RIRP68",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:22:45.849Z"
+      "checkedAt": "2026-12-06T12:22:23.788Z"
     },
     {
       "sku": "2256018ROTHT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:48.670Z"
+      "checkedAt": "2026-12-06T12:22:27.138Z"
     },
     {
       "sku": "2256018ROADRXQU",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:51.401Z"
+      "checkedAt": "2026-12-06T12:22:30.363Z"
     },
     {
       "sku": "2256018COMF100",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:54.142Z"
+      "checkedAt": "2026-12-06T12:22:33.432Z"
     },
     {
       "sku": "2256018NXGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:22:56.843Z"
+      "checkedAt": "2026-12-06T12:22:36.530Z"
     },
     {
       "sku": "2256516SNP66",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:22:59.593Z"
+      "checkedAt": "2026-12-06T12:22:39.569Z"
     },
     {
       "sku": "2256516G326",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:23:02.296Z"
+      "checkedAt": "2026-12-06T12:22:43.500Z"
     },
     {
       "sku": "2256517GRENH02",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:05.023Z"
+      "checkedAt": "2026-12-06T12:22:46.754Z"
     },
     {
       "sku": "2256517NXGTX",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:23:07.744Z"
+      "checkedAt": "2026-12-06T12:22:49.796Z"
     },
     {
       "sku": "2256517ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:10.505Z"
+      "checkedAt": "2026-12-06T12:22:52.782Z"
     },
     {
       "sku": "2256517GODSL369",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:13.249Z"
+      "checkedAt": "2026-12-06T12:22:55.799Z"
     },
     {
       "sku": "2257015ROADMP9",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:23:15.990Z"
+      "checkedAt": "2026-12-06T12:22:58.834Z"
     },
     {
       "sku": "2257016MINM06",
       "status": "ok",
-      "available": 8,
-      "checkedAt": "2026-12-05T12:23:18.810Z"
+      "available": 4,
+      "checkedAt": "2026-12-06T12:23:01.835Z"
     },
     {
       "sku": "2257016WZR505T",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:23:21.553Z"
+      "checkedAt": "2026-12-06T12:23:04.854Z"
     },
     {
       "sku": "2257016NXHDPL",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:24.271Z"
+      "checkedAt": "2026-12-06T12:23:07.892Z"
     },
     {
       "sku": "2257016NXATPRO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:26.998Z"
+      "checkedAt": "2026-12-06T12:23:10.852Z"
     },
     {
       "sku": "2257017DAT20",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:23:29.678Z"
+      "checkedAt": "2026-12-06T12:23:13.933Z"
     },
     {
       "sku": "2257515ZXAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:32.406Z"
+      "checkedAt": "2026-12-06T12:23:16.990Z"
     },
     {
       "sku": "2257516UESTAT21R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:35.138Z"
+      "checkedAt": "2026-12-06T12:23:19.956Z"
     },
     {
       "sku": "2257516APTA007",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:37.961Z"
+      "checkedAt": "2026-12-06T12:23:23.024Z"
     },
     {
       "sku": "2257516MR300M",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:40.695Z"
+      "checkedAt": "2026-12-06T12:23:26.038Z"
     },
     {
       "sku": "2257516APAL",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:43.357Z"
+      "checkedAt": "2026-12-06T12:23:29.045Z"
     },
     {
       "sku": "2257516NXCT8",
@@ -2379,67 +2379,67 @@
       "sku": "2257516NXATPRO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:49.002Z"
+      "checkedAt": "2026-12-06T12:23:35.086Z"
     },
     {
       "sku": "2353519ROADMUHP08",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:23:51.883Z"
+      "checkedAt": "2026-12-06T12:23:38.035Z"
     },
     {
       "sku": "2354018WARR35",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:23:54.824Z"
+      "checkedAt": "2026-12-06T12:23:41.094Z"
     },
     {
       "sku": "2354018ROADU11",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:23:57.528Z"
+      "checkedAt": "2026-12-06T12:23:44.008Z"
     },
     {
       "sku": "2354517ROADRXMO",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:24:00.252Z"
+      "checkedAt": "2026-12-06T12:23:46.972Z"
     },
     {
       "sku": "2354517COSILENCYW",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:03.212Z"
+      "checkedAt": "2026-12-06T12:23:49.949Z"
     },
     {
       "sku": "2354518ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:05.965Z"
+      "checkedAt": "2026-12-06T12:23:52.942Z"
     },
     {
       "sku": "2354518WAR35",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:24:08.982Z"
+      "checkedAt": "2026-12-06T12:23:55.836Z"
     },
     {
       "sku": "2354520TIODU71R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:11.767Z"
+      "checkedAt": "2026-12-06T12:23:58.735Z"
     },
     {
       "sku": "2355018R35W",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:14.580Z"
+      "checkedAt": "2026-12-06T12:24:01.656Z"
     },
     {
       "sku": "2355019ASTRARR1R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:17.633Z"
+      "checkedAt": "2026-12-06T12:24:04.649Z"
     },
     {
       "sku": "2355019PURESPEEDC",
@@ -2457,19 +2457,19 @@
       "sku": "2355517WARR35",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:26.020Z"
+      "checkedAt": "2026-12-06T12:24:13.684Z"
     },
     {
       "sku": "2355518WAR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:28.697Z"
+      "checkedAt": "2026-12-06T12:24:16.774Z"
     },
     {
       "sku": "2355518ROADT02",
       "status": "ok",
       "available": 10,
-      "checkedAt": "2026-12-05T12:24:31.365Z"
+      "checkedAt": "2026-12-06T12:24:19.737Z"
     },
     {
       "sku": "2355518NXNFSU1",
@@ -2481,49 +2481,49 @@
       "sku": "2355518GODSU318",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:36.920Z"
+      "checkedAt": "2026-12-06T12:24:25.716Z"
     },
     {
       "sku": "2355519WARCOS",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:39.700Z"
+      "checkedAt": "2026-12-06T12:24:28.687Z"
     },
     {
       "sku": "2355519ROADT02",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:42.399Z"
+      "checkedAt": "2026-12-06T12:24:31.757Z"
     },
     {
       "sku": "2355519COMF1100",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:45.064Z"
+      "checkedAt": "2026-12-06T12:24:34.685Z"
     },
     {
       "sku": "2356016COMF000",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:24:48.039Z"
+      "checkedAt": "2026-12-06T12:24:37.691Z"
     },
     {
       "sku": "2356016WAND",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:50.762Z"
+      "checkedAt": "2026-12-06T12:24:40.731Z"
     },
     {
       "sku": "2356016SNXS7",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:24:53.540Z"
+      "checkedAt": "2026-12-06T12:24:43.682Z"
     },
     {
       "sku": "2356017APTA25Y",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:24:56.260Z"
+      "checkedAt": "2026-12-06T12:24:46.661Z"
     },
     {
       "sku": "2356017ROADHT02",
@@ -2535,157 +2535,157 @@
       "sku": "2356017COMFCF35",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:00.551Z"
+      "checkedAt": "2026-12-06T12:24:51.091Z"
     },
     {
       "sku": "2356018ROADAT21",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:03.605Z"
+      "checkedAt": "2026-12-06T12:24:54.081Z"
     },
     {
       "sku": "2356018GOLRP68",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:06.518Z"
+      "checkedAt": "2026-12-06T12:24:57.063Z"
     },
     {
       "sku": "2356018ROTRF10",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:09.746Z"
+      "checkedAt": "2026-12-06T12:24:59.979Z"
     },
     {
       "sku": "2356018YOKOG055",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:13.084Z"
+      "checkedAt": "2026-12-06T12:25:03.063Z"
     },
     {
       "sku": "2356018COMFCF11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:16.042Z"
+      "checkedAt": "2026-12-06T12:25:06.181Z"
     },
     {
       "sku": "2356516COMF350",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:19.318Z"
+      "checkedAt": "2026-12-06T12:25:09.164Z"
     },
     {
       "sku": "2356516ROADMP9",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:22.089Z"
+      "checkedAt": "2026-12-06T12:25:12.205Z"
     },
     {
       "sku": "2356517NXGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:24.869Z"
+      "checkedAt": "2026-12-06T12:25:15.267Z"
     },
     {
       "sku": "2356517ROADT01",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:25:27.673Z"
+      "checkedAt": "2026-12-06T12:25:18.250Z"
     },
     {
       "sku": "2356517ROADT21",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:30.365Z"
+      "checkedAt": "2026-12-06T12:25:21.248Z"
     },
     {
       "sku": "2356517TRANSGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:33.057Z"
+      "checkedAt": "2026-12-06T12:25:24.339Z"
     },
     {
       "sku": "2356518SR1HPW",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:35.746Z"
+      "checkedAt": "2026-12-06T12:25:27.439Z"
     },
     {
       "sku": "2357016GODSU317",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:38.471Z"
+      "checkedAt": "2026-12-06T12:25:30.455Z"
     },
     {
       "sku": "2357016ROADT01",
       "status": "ok",
-      "available": 4,
-      "checkedAt": "2026-12-05T12:25:41.389Z"
+      "available": 0,
+      "checkedAt": "2026-12-06T12:25:33.597Z"
     },
     {
       "sku": "2357016ROADAT21",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:44.295Z"
+      "checkedAt": "2026-12-06T12:25:36.636Z"
     },
     {
       "sku": "2357016MRAT172",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:47.014Z"
+      "checkedAt": "2026-12-06T12:25:40.138Z"
     },
     {
       "sku": "2357016NXATPRO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:49.930Z"
+      "checkedAt": "2026-12-06T12:25:43.083Z"
     },
     {
       "sku": "2357017MAHO77G",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:25:52.964Z"
+      "checkedAt": "2026-12-06T12:25:46.188Z"
     },
     {
       "sku": "2357515SNAT2",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:55.964Z"
+      "checkedAt": "2026-12-06T12:25:49.107Z"
     },
     {
       "sku": "2357515SUMAAIN",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:25:58.735Z"
+      "checkedAt": "2026-12-06T12:25:52.054Z"
     },
     {
       "sku": "2357515TRACAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:01.592Z"
+      "checkedAt": "2026-12-06T12:25:54.980Z"
     },
     {
       "sku": "2357515ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:04.394Z"
+      "checkedAt": "2026-12-06T12:25:57.946Z"
     },
     {
       "sku": "2357515XBMT2",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:07.218Z"
+      "checkedAt": "2026-12-06T12:26:01.039Z"
     },
     {
       "sku": "2453518ROADU11",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:26:10.022Z"
+      "checkedAt": "2026-12-06T12:26:04.170Z"
     },
     {
       "sku": "2453518ROADU11RF",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:13.075Z"
+      "checkedAt": "2026-12-06T12:26:07.173Z"
     },
     {
       "sku": "2453519ROADU11",
@@ -2709,67 +2709,67 @@
       "sku": "2454018ROADRFT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:23.003Z"
+      "checkedAt": "2026-12-06T12:26:17.898Z"
     },
     {
       "sku": "2454018ROADU11",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:25.760Z"
+      "checkedAt": "2026-12-06T12:26:20.867Z"
     },
     {
       "sku": "2454018SNLZ56RFT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:28.502Z"
+      "checkedAt": "2026-12-06T12:26:23.842Z"
     },
     {
       "sku": "2454019ROADU11",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:31.253Z"
+      "checkedAt": "2026-12-06T12:26:26.806Z"
     },
     {
       "sku": "2454517SNLZ56",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:33.994Z"
+      "checkedAt": "2026-12-06T12:26:29.926Z"
     },
     {
       "sku": "2454518ROADMUHP08",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:26:36.684Z"
+      "checkedAt": "2026-12-06T12:26:32.898Z"
     },
     {
       "sku": "2454518ROADU11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:39.378Z"
+      "checkedAt": "2026-12-06T12:26:35.780Z"
     },
     {
       "sku": "2454518ROADU11RFT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:26:42.138Z"
+      "checkedAt": "2026-12-06T12:26:38.770Z"
     },
     {
       "sku": "2454519SNUHP08",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:44.863Z"
+      "checkedAt": "2026-12-06T12:26:41.738Z"
     },
     {
       "sku": "2454520WARWON",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:47.546Z"
+      "checkedAt": "2026-12-06T12:26:44.785Z"
     },
     {
       "sku": "2455018PRPZERO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:50.254Z"
+      "checkedAt": "2026-12-06T12:26:47.763Z"
     },
     {
       "sku": "2455019SNLZ56",
@@ -2781,85 +2781,85 @@
       "sku": "2455020SNLZ56",
       "status": "ok",
       "available": 1,
-      "checkedAt": "2026-12-05T12:26:55.684Z"
+      "checkedAt": "2026-12-06T12:26:53.720Z"
     },
     {
       "sku": "2456018FORZARR4R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:26:58.344Z"
+      "checkedAt": "2026-12-06T12:26:56.782Z"
     },
     {
       "sku": "2456517ROADT01",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:01.017Z"
+      "checkedAt": "2026-12-06T12:26:59.832Z"
     },
     {
       "sku": "2456517SUMAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:03.714Z"
+      "checkedAt": "2026-12-06T12:27:02.934Z"
     },
     {
       "sku": "2456517ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:06.375Z"
+      "checkedAt": "2026-12-06T12:27:05.943Z"
     },
     {
       "sku": "2456517MRAT172",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:27:09.089Z"
+      "checkedAt": "2026-12-06T12:27:09.122Z"
     },
     {
       "sku": "2457016ROADMMT2",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:27:11.744Z"
+      "checkedAt": "2026-12-06T12:27:12.139Z"
     },
     {
       "sku": "2457016ROADT21",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:27:14.421Z"
+      "checkedAt": "2026-12-06T12:27:15.121Z"
     },
     {
       "sku": "2457016SNAT1",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:17.113Z"
+      "checkedAt": "2026-12-06T12:27:18.127Z"
     },
     {
       "sku": "2457016SUMAAIN",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:27:19.785Z"
+      "checkedAt": "2026-12-06T12:27:21.226Z"
     },
     {
       "sku": "2457016ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:22.484Z"
+      "checkedAt": "2026-12-06T12:27:24.561Z"
     },
     {
       "sku": "2457016RODHT01",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:25.231Z"
+      "checkedAt": "2026-12-06T12:27:27.580Z"
     },
     {
       "sku": "2457017RODHT02",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:27.946Z"
+      "checkedAt": "2026-12-06T12:27:30.511Z"
     },
     {
       "sku": "2457017ROADT21",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:30.644Z"
+      "checkedAt": "2026-12-06T12:27:33.593Z"
     },
     {
       "sku": "2457515SNAT2",
@@ -2871,43 +2871,43 @@
       "sku": "2457516TRANMT01",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:27:36.097Z"
+      "checkedAt": "2026-12-06T12:27:39.713Z"
     },
     {
       "sku": "2457516ROADT21",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:38.825Z"
+      "checkedAt": "2026-12-06T12:27:42.695Z"
     },
     {
       "sku": "2457516SUMAAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:41.584Z"
+      "checkedAt": "2026-12-06T12:27:45.664Z"
     },
     {
       "sku": "2457516ONAT887",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:27:44.283Z"
+      "checkedAt": "2026-12-06T12:27:48.790Z"
     },
     {
       "sku": "2457516SNAT2",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:27:47.091Z"
+      "checkedAt": "2026-12-06T12:27:51.817Z"
     },
     {
       "sku": "2457516SNRT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:27:49.775Z"
+      "checkedAt": "2026-12-06T12:27:54.799Z"
     },
     {
       "sku": "2457516RODAT21LT",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:27:52.454Z"
+      "checkedAt": "2026-12-06T12:27:57.864Z"
     },
     {
       "sku": "2553020SNLZ56",
@@ -2925,91 +2925,91 @@
       "sku": "2554520COSILENCYW",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:27:59.189Z"
+      "checkedAt": "2026-12-06T12:28:05.362Z"
     },
     {
       "sku": "2555019ROADT02",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:01.835Z"
+      "checkedAt": "2026-12-06T12:28:08.370Z"
     },
     {
       "sku": "2555020ROADMUHP07",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:04.507Z"
+      "checkedAt": "2026-12-06T12:28:11.358Z"
     },
     {
       "sku": "2555020ROADHT02",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:28:07.194Z"
+      "checkedAt": "2026-12-06T12:28:14.490Z"
     },
     {
       "sku": "2555518TRAN1085",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:09.844Z"
+      "checkedAt": "2026-12-06T12:28:17.514Z"
     },
     {
       "sku": "2555518NXGTX",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:12.561Z"
+      "checkedAt": "2026-12-06T12:28:20.476Z"
     },
     {
       "sku": "2555519ROADU01",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:15.241Z"
+      "checkedAt": "2026-12-06T12:28:23.406Z"
     },
     {
       "sku": "2555519PIR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:17.921Z"
+      "checkedAt": "2026-12-06T12:28:26.391Z"
     },
     {
       "sku": "2555520SOLITUDET",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:28:20.611Z"
+      "checkedAt": "2026-12-06T12:28:29.349Z"
     },
     {
       "sku": "2555520PRATR",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:28:23.307Z"
+      "checkedAt": "2026-12-06T12:28:32.283Z"
     },
     {
       "sku": "2556018RODAT21",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:26.027Z"
+      "checkedAt": "2026-12-06T12:28:35.249Z"
     },
     {
       "sku": "2556018ROADU01",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:28:28.740Z"
+      "checkedAt": "2026-12-06T12:28:38.234Z"
     },
     {
       "sku": "2556018COMFCF11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:31.384Z"
+      "checkedAt": "2026-12-06T12:28:41.187Z"
     },
     {
       "sku": "2556018RAUFFTHT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:34.124Z"
+      "checkedAt": "2026-12-06T12:28:44.216Z"
     },
     {
       "sku": "2556517UESTAT21R",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:28:36.824Z"
+      "checkedAt": "2026-12-06T12:28:47.275Z"
     },
     {
       "sku": "2557015SNAT2",
@@ -3021,31 +3021,31 @@
       "sku": "2557016NXAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:42.351Z"
+      "checkedAt": "2026-12-06T12:28:53.219Z"
     },
     {
       "sku": "2557016MRAT172",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:28:45.026Z"
+      "checkedAt": "2026-12-06T12:28:56.181Z"
     },
     {
       "sku": "2557016SNRT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:47.735Z"
+      "checkedAt": "2026-12-06T12:28:59.261Z"
     },
     {
       "sku": "2557016SUMAAIN",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:28:50.492Z"
+      "checkedAt": "2026-12-06T12:29:02.229Z"
     },
     {
       "sku": "2557016MRHT172",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:28:53.192Z"
+      "checkedAt": "2026-12-06T12:29:05.205Z"
     },
     {
       "sku": "2557017BRAT",
@@ -3069,49 +3069,49 @@
       "sku": "2655020SUMAAIN",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:02.538Z"
+      "checkedAt": "2026-12-06T12:29:15.600Z"
     },
     {
       "sku": "2656018SUMAAIN",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:05.199Z"
+      "checkedAt": "2026-12-06T12:29:18.513Z"
     },
     {
       "sku": "2656018ROADT02",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:07.865Z"
+      "checkedAt": "2026-12-06T12:29:21.416Z"
     },
     {
       "sku": "2656018AATTWOG",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:10.542Z"
+      "checkedAt": "2026-12-06T12:29:24.384Z"
     },
     {
       "sku": "2656018ROTRF10",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:13.240Z"
+      "checkedAt": "2026-12-06T12:29:27.323Z"
     },
     {
       "sku": "2656018RIRP68",
       "status": "ok",
       "available": 7,
-      "checkedAt": "2026-12-05T12:29:15.908Z"
+      "checkedAt": "2026-12-06T12:29:30.237Z"
     },
     {
       "sku": "2656018COOPAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:18.610Z"
+      "checkedAt": "2026-12-06T12:29:33.126Z"
     },
     {
       "sku": "2656517COMFCF11",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:21.277Z"
+      "checkedAt": "2026-12-06T12:29:36.039Z"
     },
     {
       "sku": "2656517NXTAPRO",
@@ -3123,19 +3123,19 @@
       "sku": "2656517ROADT21",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:26.621Z"
+      "checkedAt": "2026-12-06T12:29:41.882Z"
     },
     {
       "sku": "2656517ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:29.271Z"
+      "checkedAt": "2026-12-06T12:29:44.835Z"
     },
     {
       "sku": "2656517WZR505T",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:29:31.955Z"
+      "checkedAt": "2026-12-06T12:29:47.731Z"
     },
     {
       "sku": "2656517SNRT",
@@ -3147,13 +3147,13 @@
       "sku": "2656517SUMAAIN",
       "status": "ok",
       "available": 5,
-      "checkedAt": "2026-12-05T12:29:37.390Z"
+      "checkedAt": "2026-12-06T12:29:53.649Z"
     },
     {
       "sku": "2656517WINDAT2NEW",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:40.091Z"
+      "checkedAt": "2026-12-06T12:29:56.564Z"
     },
     {
       "sku": "2656517ROADMMT2",
@@ -3165,109 +3165,109 @@
       "sku": "2656518SUMAALLTE",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:44.096Z"
+      "checkedAt": "2026-12-06T12:30:00.938Z"
     },
     {
       "sku": "2656518WESTSU318",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:46.793Z"
+      "checkedAt": "2026-12-06T12:30:03.998Z"
     },
     {
       "sku": "2656518GITI",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:29:49.443Z"
+      "checkedAt": "2026-12-06T12:30:07.182Z"
     },
     {
       "sku": "2657016AT21R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:52.108Z"
+      "checkedAt": "2026-12-06T12:30:10.178Z"
     },
     {
       "sku": "2657016BR684",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:54.746Z"
+      "checkedAt": "2026-12-06T12:30:13.209Z"
     },
     {
       "sku": "2657016SUMAAIN",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:29:57.407Z"
+      "checkedAt": "2026-12-06T12:30:16.152Z"
     },
     {
       "sku": "2657016MRAT172",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:30:00.037Z"
+      "checkedAt": "2026-12-06T12:30:19.049Z"
     },
     {
       "sku": "2657016ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:02.842Z"
+      "checkedAt": "2026-12-06T12:30:21.984Z"
     },
     {
       "sku": "2657016NXATPRO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:05.679Z"
+      "checkedAt": "2026-12-06T12:30:24.980Z"
     },
     {
       "sku": "2657017ROADMMT2",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:30:08.400Z"
+      "checkedAt": "2026-12-06T12:30:28.065Z"
     },
     {
       "sku": "2657017SNAT2",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:30:11.224Z"
+      "checkedAt": "2026-12-06T12:30:30.987Z"
     },
     {
       "sku": "2657017APAPHT2",
       "status": "ok",
       "available": 20,
-      "checkedAt": "2026-12-05T12:30:13.890Z"
+      "checkedAt": "2026-12-06T12:30:33.928Z"
     },
     {
       "sku": "2657017ONAT887",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:30:16.567Z"
+      "checkedAt": "2026-12-06T12:30:36.926Z"
     },
     {
       "sku": "2657017UESTAT21R",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:19.236Z"
+      "checkedAt": "2026-12-06T12:30:39.941Z"
     },
     {
       "sku": "2657516MRAT172",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:30:21.965Z"
+      "checkedAt": "2026-12-06T12:30:42.842Z"
     },
     {
       "sku": "2657516SNRT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:24.652Z"
+      "checkedAt": "2026-12-06T12:30:45.745Z"
     },
     {
       "sku": "2657516SUMAAIN",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:27.353Z"
+      "checkedAt": "2026-12-06T12:30:48.688Z"
     },
     {
       "sku": "2657516NXATPRO10PR",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:30.043Z"
+      "checkedAt": "2026-12-06T12:30:51.662Z"
     },
     {
       "sku": "2753021SNNLZ56",
@@ -3291,7 +3291,7 @@
       "sku": "2754521SNUHP08",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:40.049Z"
+      "checkedAt": "2026-12-06T12:31:01.936Z"
     },
     {
       "sku": "2755021SNLZ56",
@@ -3309,7 +3309,7 @@
       "sku": "2755520WINDAT2NEW",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:46.787Z"
+      "checkedAt": "2026-12-06T12:31:09.268Z"
     },
     {
       "sku": "2756020COMFCF11",
@@ -3333,31 +3333,31 @@
       "sku": "2785014STAT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:30:57.508Z"
+      "checkedAt": "2026-12-06T12:31:20.893Z"
     },
     {
       "sku": "2785014STMT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:31:00.227Z"
+      "checkedAt": "2026-12-06T12:31:23.800Z"
     },
     {
       "sku": "2853522SNLZ56",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:02.976Z"
+      "checkedAt": "2026-12-06T12:31:26.787Z"
     },
     {
       "sku": "2854022SNUHP07",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:05.655Z"
+      "checkedAt": "2026-12-06T12:31:29.773Z"
     },
     {
       "sku": "2854522SNUHP07",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:08.415Z"
+      "checkedAt": "2026-12-06T12:31:33.492Z"
     },
     {
       "sku": "2857017SNRT",
@@ -3369,43 +3369,43 @@
       "sku": "2857017ONAT887",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:31:13.778Z"
+      "checkedAt": "2026-12-06T12:31:39.569Z"
     },
     {
       "sku": "2954020ROTRS01",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:31:16.458Z"
+      "checkedAt": "2026-12-06T12:31:42.526Z"
     },
     {
       "sku": "2954022SNLZ56",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:19.124Z"
+      "checkedAt": "2026-12-06T12:31:45.456Z"
     },
     {
       "sku": "2954520SNUHP07",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:21.786Z"
+      "checkedAt": "2026-12-06T12:31:48.387Z"
     },
     {
       "sku": "3054020SNLZ56",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:24.465Z"
+      "checkedAt": "2026-12-06T12:31:51.325Z"
     },
     {
       "sku": "31105015SUMAAIN",
       "status": "ok",
-      "available": 1,
-      "checkedAt": "2026-12-05T12:31:27.167Z"
+      "available": 0,
+      "checkedAt": "2026-12-06T12:31:54.368Z"
     },
     {
       "sku": "31105015XBHT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:31:29.832Z"
+      "checkedAt": "2026-12-06T12:31:57.292Z"
     },
     {
       "sku": "31105015MRMT",
@@ -3417,13 +3417,13 @@
       "sku": "31105015NXATPRO",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:31:35.155Z"
+      "checkedAt": "2026-12-06T12:32:03.309Z"
     },
     {
       "sku": "3153520SONIX",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:31:37.801Z"
+      "checkedAt": "2026-12-06T12:32:06.411Z"
     },
     {
       "sku": "33125020SNRT",
@@ -3435,67 +3435,67 @@
       "sku": "35125022SNRT",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:31:43.233Z"
+      "checkedAt": "2026-12-06T12:32:12.394Z"
     },
     {
       "sku": "50012ONAT",
       "status": "ok",
       "available": 10,
-      "checkedAt": "2026-12-05T12:31:45.885Z"
+      "checkedAt": "2026-12-06T12:32:15.377Z"
     },
     {
       "sku": "50012SNP28",
       "status": "ok",
       "available": 6,
-      "checkedAt": "2026-12-05T12:31:48.530Z"
+      "checkedAt": "2026-12-06T12:32:18.631Z"
     },
     {
       "sku": "55012BCTBL808",
       "status": "ok",
       "available": 8,
-      "checkedAt": "2026-12-05T12:31:51.205Z"
+      "checkedAt": "2026-12-06T12:32:21.628Z"
     },
     {
       "sku": "55013LONGZT80",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:31:53.857Z"
+      "checkedAt": "2026-12-06T12:32:24.905Z"
     },
     {
       "sku": "65016DK259",
       "status": "ok",
       "available": 3,
-      "checkedAt": "2026-12-05T12:31:56.496Z"
+      "checkedAt": "2026-12-06T12:32:27.928Z"
     },
     {
       "sku": "70015HONAL4000",
       "status": "ok",
       "available": 0,
-      "checkedAt": "2026-12-05T12:31:59.207Z"
+      "checkedAt": "2026-12-06T12:32:31.047Z"
     },
     {
       "sku": "70016SYT819",
       "status": "ok",
       "available": 2,
-      "checkedAt": "2026-12-05T12:32:01.885Z"
+      "checkedAt": "2026-12-06T12:32:34.058Z"
     },
     {
       "sku": "70016SYT802",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:32:04.609Z"
+      "checkedAt": "2026-12-06T12:32:37.355Z"
     },
     {
       "sku": "75016DR601",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:32:07.317Z"
+      "checkedAt": "2026-12-06T12:32:40.300Z"
     },
     {
       "sku": "75016DR816",
       "status": "ok",
       "available": 4,
-      "checkedAt": "2026-12-05T12:32:10.001Z"
+      "checkedAt": "2026-12-06T12:32:43.706Z"
     }
   ]
 }
