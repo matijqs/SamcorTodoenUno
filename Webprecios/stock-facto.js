@@ -26,24 +26,42 @@
     return `Stock separado por bodega · Actualización diaria · ${date}`;
   }
 
+  function warehouseLabel(row) {
+    const raw = String(row?.name || row?.id || '').trim();
+    if (!raw) return 'Bodega sin identificar';
+    return /^bodega\b/i.test(raw) ? raw : `Bodega ${raw}`;
+  }
+
+  function availabilityText(available, needed) {
+    if (available <= 0) return 'Sin disponibilidad';
+    if (available < needed) return `No alcanza para ${needed}`;
+    return `Alcanza para ${needed}`;
+  }
+
   function stockView(snapshot, sku, needed, warehouseId) {
     const item = snapshot?.products.get(String(sku || '').trim());
     if (!item) return { tone: 'unknown', text: 'Stock sin verificar' };
     if (!warehouseId) {
       const rows = Object.values(item.warehouses);
       if (!rows.length) return { tone: 'unknown', text: 'Stock sin verificar' };
+      const hasEnough = rows.some(row => row.available >= needed);
+      const hasAny = rows.some(row => row.available > 0);
       return {
-        tone: 'ok',
-        text: rows.map(row => `${row.name}: ${new Intl.NumberFormat('es-CL', { maximumFractionDigits: 3 }).format(row.available)} u`).join(' · '),
+        tone: hasEnough ? 'ok' : hasAny ? 'low' : 'empty',
+        text: rows.map(row => {
+          const amount = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 3 }).format(row.available);
+          return `${warehouseLabel(row)}: ${amount} u · ${availabilityText(row.available, needed)}`;
+        }).join(' | '),
         warehouses: rows,
       };
     }
     const row = item.warehouses[String(warehouseId)];
     if (!row) return { tone: 'unknown', text: 'Sin stock verificado en esa bodega' };
     const amount = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 3 }).format(row.available);
-    if (row.available <= 0) return { tone: 'empty', text: `${row.name}: ${amount} u · Sin disponibilidad` };
-    if (row.available < needed) return { tone: 'low', text: `${row.name}: ${amount} u · No alcanza para ${needed}` };
-    return { tone: 'ok', text: `${row.name}: ${amount} u · Alcanza para ${needed}` };
+    const label = warehouseLabel(row);
+    if (row.available <= 0) return { tone: 'empty', text: `${label}: ${amount} u · Sin disponibilidad` };
+    if (row.available < needed) return { tone: 'low', text: `${label}: ${amount} u · No alcanza para ${needed}` };
+    return { tone: 'ok', text: `${label}: ${amount} u · Alcanza para ${needed}` };
   }
 
   async function load(fetchImpl = root.fetch.bind(root)) {
