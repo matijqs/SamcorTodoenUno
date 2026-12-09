@@ -234,12 +234,23 @@ function availableAcrossLocations(inventories) {
 }
 
 function locationList(response) {
-  if (Array.isArray(response)) return response;
-  const candidates = isObject(response)
-    ? Object.values(response).filter(value => Array.isArray(value))
-    : [];
-  const lists = candidates.filter(list => list.some(item => isObject(item) && Object.hasOwn(item, 'product_location_id')));
-  return lists.length === 1 ? lists[0] : [];
+  const candidates = [];
+  const visit = (value, depth = 0) => {
+    if (depth > 4 || value === null || value === undefined) return;
+    if (Array.isArray(value)) {
+      if (value.some(item => isObject(item)
+        && (Object.hasOwn(item, 'product_location_id') || Object.hasOwn(item, 'location_id') || Object.hasOwn(item, 'id'))
+        && (Object.hasOwn(item, 'name') || Object.hasOwn(item, 'location_name')))) {
+        candidates.push(value);
+        return;
+      }
+      value.forEach(item => visit(item, depth + 1));
+      return;
+    }
+    if (isObject(value)) Object.values(value).forEach(child => visit(child, depth + 1));
+  };
+  visit(response);
+  return candidates[0] || [];
 }
 
 function warehousesFromInventories(inventories, locationNames = {}) {
@@ -310,8 +321,8 @@ export function createStockReader({ credentials, fetchImpl = fetch, now = Date.n
       try {
         const locations = locationList(await request(fetchImpl, '/product_locations', { token }));
         locationNames = Object.fromEntries(locations.map(location => {
-          const id = locationKey(location.product_location_id);
-          return id ? [id, String(location.name || id).trim()] : null;
+          const id = locationKey(location.product_location_id ?? location.location_id ?? location.id);
+          return id ? [id, String(location.name || location.location_name || id).trim()] : null;
         }).filter(Boolean));
       } catch {
         locationNames = {};
