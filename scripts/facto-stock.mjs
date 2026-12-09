@@ -233,7 +233,16 @@ function availableAcrossLocations(inventories) {
   return total;
 }
 
-function warehousesFromInventories(inventories) {
+function locationList(response) {
+  if (Array.isArray(response)) return response;
+  const candidates = isObject(response)
+    ? Object.values(response).filter(value => Array.isArray(value))
+    : [];
+  const lists = candidates.filter(list => list.some(item => isObject(item) && Object.hasOwn(item, 'product_location_id')));
+  return lists.length === 1 ? lists[0] : [];
+}
+
+function warehousesFromInventories(inventories, locationNames = {}) {
   if (!isObject(inventories) || !Array.isArray(inventories.details)
       || inventories.details.length === 0) return null;
   const warehouses = {};
@@ -244,17 +253,17 @@ function warehousesFromInventories(inventories) {
     const available = quantity(row.available_quantity);
     if (key === null || seen.has(key) || available === null) return null;
     seen.add(key);
-    const name = typeof row.product_location_name === 'string' && row.product_location_name.trim()
+    const fallbackName = typeof row.product_location_name === 'string' && row.product_location_name.trim()
       ? row.product_location_name.trim()
       : typeof row.location_name === 'string' && row.location_name.trim()
         ? row.location_name.trim()
         : key;
-    warehouses[key] = { id: key, name, available };
+    warehouses[key] = { id: key, name: locationNames[key] || fallbackName, available };
   }
   return warehouses;
 }
 
-async function stockWithToken(sku, token, fetchImpl) {
+async function stockWithToken(sku, token, fetchImpl, locationNames = {}) {
   const listingResponse = await request(fetchImpl, `/products?${new URLSearchParams({ sku })}`, { token });
   const products = productList(listingResponse);
   const matches = products.filter(product => isObject(product) && product.sku === sku);
@@ -269,7 +278,7 @@ async function stockWithToken(sku, token, fetchImpl) {
   if (!isObject(product) || product.sku !== sku || String(product.product_id) !== String(id)) {
     throw new FactoError(`El detalle recibido no corresponde al producto solicitado. Stock sin verificar. Estructura del detalle (solo tipos): ${responseShape(product)}.`);
   }
-  const warehouses = warehousesFromInventories(product.inventories);
+  const warehouses = warehousesFromInventories(product.inventories, locationNames);
   if (warehouses === null) throw new FactoError(`Facto no entregó un detalle por bodega válido, completo y sin duplicados. Stock sin verificar. Estructura de inventario (solo tipos): ${responseShape(product.inventories)}.`);
   const total = Object.values(warehouses).reduce((sum, row) => sum + row.available, 0);
   return { sku, available: total, warehouses, checkedAt: new Date().toISOString() };
@@ -283,9 +292,11 @@ export async function readStock({ credentials, sku, fetchImpl = fetch }) {
 
 // Una sesión por sincronización, renovada antes de que caduque el token.
 // El token nunca se escribe en el archivo público.
-export function createStockReader({ credentials, fetchImpl = fetch, now = Date.now }) {
+export function createStockReader({ credentials, fetchImpl = fetch, now = Date.now, loadLocations = false }) {
   let token;
   let expiresAt = 0;
+  let locationNames = {};
+  let locationsLoaded = false;
   return async sku => {
     sku = validateSku(sku);
     if (!token || now() >= expiresAt) {
@@ -295,7 +306,19 @@ export function createStockReader({ credentials, fetchImpl = fetch, now = Date.n
       const seconds = Number.isFinite(ttl) && ttl > 0 ? Math.min(ttl, 3600) : 3600;
       expiresAt = now() + Math.max(1, seconds - Math.min(60, seconds / 10)) * 1000;
     }
-    return stockWithToken(sku, token, fetchImpl);
+    if (loadLocations && !locationsLoaded) {
+      try {
+        const locations = locationList(await request(fetchImpl, '/product_locations', { token }));
+        locationNames = Object.fromEntries(locations.map(location => {
+          const id = locationKey(location.product_location_id);
+          return id ? [id, String(location.name || id).trim()] : null;
+        }).filter(Boolean));
+      } catch {
+        locationNames = {};
+      }
+      locationsLoaded = true;
+    }
+    return stockWithToken(sku, token, fetchImpl, locationNames);
   };
 }
 
