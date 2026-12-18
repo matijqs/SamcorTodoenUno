@@ -199,7 +199,7 @@ function mostrarResultados(resultados, medidaBuscada) {
       esMedidaSinInstalacion(fila["DESCRIPCION"] || "")
     );
 
-    if (!todosSinInstalacion) {
+if (!todosSinInstalacion) {
       let textoPromocion = "";
       if (columnaPrecio === "X 4 EFEC") {
           textoPromocion = "Incluye instalación, balanceo y válvula nueva. Oferta válida con efectivo o transferencia.";
@@ -211,17 +211,19 @@ function mostrarResultados(resultados, medidaBuscada) {
           textoPromocion = "Incluye instalación, balanceo y válvula normal.";
       }
 
+      const textoValidez = "Cotización válida por 7 días hábiles";
+
       const footerElemento = document.createElement("p");
       footerElemento.id = "texto-bajadas";
       footerElemento.style.marginTop = "20px";
       footerElemento.style.color = "#ff0000"; 
-      footerElemento.innerHTML = `<em>${textoPromocion}</em>`;
+      footerElemento.innerHTML = `<em>${textoPromocion}</em><br><strong>${textoValidez}</strong>`;
       
-      footerElemento.dataset.textoCopia = textoPromocion;
+      // Se agregan los asteriscos para que al pegar en WhatsApp también salga en negrita
+      footerElemento.dataset.textoCopia = `${textoPromocion}\n*${textoValidez}*`;
       
       resultadosDiv.appendChild(footerElemento);
     }
-
     document.getElementById("copyButton").style.display = "block";
     document.getElementById("copySelectedButton").style.display = "block";
   } else {
